@@ -11,4 +11,4 @@ We have added a few ways to integrate this library with your code.
 ### Method 1 - Visual Studio
 
 To install CCoffee to Visual Studio, it is a relatively simple and quick method. Simply just drop CCoffee.h along with the resources folder, import CCoffee.h, and you'll be good.
-
+![Example Image](https://i.ibb.co/TRyctN8/example.png)
