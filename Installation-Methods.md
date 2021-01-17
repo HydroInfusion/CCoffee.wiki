@@ -16,5 +16,5 @@ To install CCoffee to Visual Studio, it is a relatively simple and quick method.
 
 ### Method 2 - Eclipse
 
-Installing CCoffee to Eclipse is essentially identical to installing CCoffee to Visual Studio. Drag, drop and import.
+Installing CCoffee to Eclipse is essentially identical to installing CCoffee to Visual Studio. Adding a library folder isn't required, all personal preference.
 ![Example Image](https://i.ibb.co/drkHSrG/ex.png)
